@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" rx="20" fill="#EDE8F2"/>
+  <circle cx="548" cy="72" r="112" fill="#DCD1E7" fill-opacity=".52"/>
+  <rect x="22" y="18" width="596" height="384" rx="19" fill="#FCFBF8"/>
+  <path d="M22 78h596" stroke="#E8E3E9"/>
+  <circle cx="53" cy="48" r="13" fill="#E9E1EF"/>
+  <path d="M47 48c4-8 8-8 12 0-4 8-8 8-12 0Z" fill="#827096"/>
+  <text x="75" y="53" fill="#343039" font-family="Arial, sans-serif" font-size="15" font-weight="700">mindease</text>
+  <rect x="533" y="37" width="55" height="22" rx="11" fill="#F0ECF3"/>
+  <circle cx="547" cy="48" r="4" fill="#8C789F"/>
+  <path d="M557 48h20" stroke="#B8AFBF" stroke-linecap="round"/>
+
+  <rect x="38" y="94" width="126" height="288" rx="12" fill="#F4F0F6"/>
+  <rect x="50" y="112" width="102" height="32" rx="7" fill="#E6DDEB"/>
+  <circle cx="64" cy="128" r="5" fill="#89769A"/>
+  <path d="M76 128h54" stroke="#6D5E7B" stroke-linecap="round"/>
+  <circle cx="64" cy="169" r="5" fill="#C5BBCD"/>
+  <path d="M76 169h45" stroke="#B9B0BE" stroke-linecap="round"/>
+  <circle cx="64" cy="202" r="5" fill="#C5BBCD"/>
+  <path d="M76 202h52" stroke="#B9B0BE" stroke-linecap="round"/>
+  <circle cx="64" cy="235" r="5" fill="#C5BBCD"/>
+  <path d="M76 235h42" stroke="#B9B0BE" stroke-linecap="round"/>
+  <path d="M51 272h99" stroke="#DED7E3"/>
+  <path d="M53 293h52M53 305h74" stroke="#C9C1CD" stroke-linecap="round"/>
+  <circle cx="58" cy="344" r="10" fill="#D5C9DF"/>
+  <path d="M76 342h48M76 350h33" stroke="#B9B0BE" stroke-linecap="round"/>
+
+  <text x="188" y="111" fill="#342F38" font-family="Arial, sans-serif" font-size="19" font-weight="700">Your wellbeing</text>
+  <text x="188" y="130" fill="#89818C" font-family="Arial, sans-serif" font-size="10">A gentle check-in for today</text>
+
+  <rect x="184" y="145" width="414" height="94" rx="12" fill="#F7F4F8" stroke="#ECE6EF"/>
+  <text x="201" y="168" fill="#6F6379" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1">MOOD CHECK-IN</text>
+  <text x="201" y="190" fill="#514B54" font-family="Arial, sans-serif" font-size="11">How are you feeling?</text>
+  <g fill="#E7E1EB" stroke="#D3C9DC">
+    <circle cx="226" cy="216" r="12"/><circle cx="274" cy="216" r="12"/><circle cx="322" cy="216" r="12"/>
+    <circle cx="370" cy="216" r="12"/><circle cx="418" cy="216" r="12"/>
+  </g>
+  <circle cx="322" cy="216" r="12" fill="#D6C8E1" stroke="#9B86AC"/>
+  <path d="M317 215h2m6 0h2M318 220c2 2 6 2 8 0" stroke="#7D688F" stroke-linecap="round"/>
+  <path d="M221 216h2m6 0h2M222 221c2 2 6 2 8 0M269 216h2m6 0h2M270 221c2 2 6 2 8 0M365 216h2m6 0h2M366 221c2 2 6 2 8 0M413 216h2m6 0h2M414 221c2 2 6 2 8 0" stroke="#9A8FA0" stroke-linecap="round"/>
+
+  <rect x="184" y="253" width="194" height="128" rx="12" fill="#FCFBF8" stroke="#E9E3EB"/>
+  <text x="200" y="276" fill="#6F6379" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing=".8">PHQ-9 CHECK-IN</text>
+  <text x="200" y="298" fill="#514B54" font-family="Arial, sans-serif" font-size="11" font-weight="700">Questionnaire</text>
+  <path d="M200 316h158" stroke="#E8E2EA" stroke-width="5" stroke-linecap="round"/>
+  <path d="M200 316h104" stroke="#9B86AC" stroke-width="5" stroke-linecap="round"/>
+  <text x="200" y="341" fill="#918895" font-family="Arial, sans-serif" font-size="9">Progress saved</text>
+  <rect x="200" y="352" width="60" height="15" rx="7.5" fill="#EEE8F2"/>
+  <path d="M211 359h38" stroke="#9A87AA" stroke-linecap="round"/>
+
+  <rect x="390" y="253" width="208" height="128" rx="12" fill="#FCFBF8" stroke="#E9E3EB"/>
+  <text x="406" y="276" fill="#6F6379" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing=".8">WEEKLY PROGRESS</text>
+  <path d="M408 348c17-8 22-4 37-19s20-1 35-11 25-2 39-18 25-3 41-15" stroke="#9B86AC" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M408 354h170" stroke="#E9E3EB"/>
+  <path d="M408 326h170M408 299h170" stroke="#F0ECF2"/>
+  <g fill="#A998B7">
+    <circle cx="445" cy="329" r="3"/><circle cx="480" cy="318" r="3"/><circle cx="519" cy="300" r="3"/><circle cx="560" cy="285" r="3"/>
+  </g>
+  <text x="409" y="370" fill="#A098A2" font-family="Arial, sans-serif" font-size="8">MON</text>
+  <text x="548" y="370" fill="#A098A2" font-family="Arial, sans-serif" font-size="8">SUN</text>
+</svg>

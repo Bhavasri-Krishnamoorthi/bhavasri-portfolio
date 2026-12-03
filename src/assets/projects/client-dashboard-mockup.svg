@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" rx="20" fill="#E8EDF0"/>
+  <circle cx="99" cy="54" r="120" fill="#D5E0E5" fill-opacity=".74"/>
+  <rect x="22" y="18" width="596" height="384" rx="19" fill="#FCFBF8"/>
+  <path d="M22 78h596" stroke="#E6E7E5"/>
+  <circle cx="51" cy="48" r="13" fill="#E5EDF0"/>
+  <path d="M45 42h12v12H45z" fill="#658292"/>
+  <text x="75" y="53" fill="#343039" font-family="Arial, sans-serif" font-size="14" font-weight="700">Client Dashboard</text>
+  <circle cx="574" cy="48" r="12" fill="#E7EDF0"/>
+  <path d="M570 48h8M574 44v8" stroke="#658292" stroke-linecap="round"/>
+
+  <rect x="38" y="94" width="126" height="288" rx="12" fill="#F0F3F4"/>
+  <rect x="50" y="112" width="102" height="32" rx="7" fill="#DFE8EC"/>
+  <rect x="60" y="123" width="9" height="9" rx="2" fill="#6E8895"/>
+  <path d="M77 128h53" stroke="#6E8895" stroke-linecap="round"/>
+  <circle cx="64" cy="169" r="5" fill="#BBC8CE"/>
+  <path d="M76 169h45" stroke="#AEBBC1" stroke-linecap="round"/>
+  <circle cx="64" cy="202" r="5" fill="#BBC8CE"/>
+  <path d="M76 202h52" stroke="#AEBBC1" stroke-linecap="round"/>
+  <circle cx="64" cy="235" r="5" fill="#BBC8CE"/>
+  <path d="M76 235h42" stroke="#AEBBC1" stroke-linecap="round"/>
+  <path d="M51 272h99M53 293h52M53 305h74" stroke="#D4DDE0" stroke-linecap="round"/>
+
+  <text x="188" y="109" fill="#343039" font-family="Arial, sans-serif" font-size="18" font-weight="700">Business overview</text>
+  <text x="188" y="128" fill="#878387" font-family="Arial, sans-serif" font-size="10">Clients, payments and activity</text>
+
+  <g>
+    <rect x="184" y="145" width="126" height="68" rx="10" fill="#F4F6F6" stroke="#E6E9E8"/>
+    <text x="198" y="164" fill="#778087" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing=".8">CLIENT PROFILES</text>
+    <circle cx="202" cy="187" r="9" fill="#C4D2D8"/><circle cx="224" cy="187" r="9" fill="#D9CFE0"/>
+    <circle cx="246" cy="187" r="9" fill="#D9D3C5"/><circle cx="268" cy="187" r="9" fill="#C7D6CC"/>
+    <path d="M284 187h12" stroke="#94A4AA" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect x="320" y="145" width="126" height="68" rx="10" fill="#F4F6F6" stroke="#E6E9E8"/>
+    <text x="334" y="164" fill="#778087" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing=".8">PAYMENT STATUS</text>
+    <rect x="334" y="176" width="47" height="18" rx="9" fill="#E5EEE7"/>
+    <circle cx="344" cy="185" r="3" fill="#719078"/>
+    <path d="M352 185h20" stroke="#759079" stroke-linecap="round"/>
+    <rect x="386" y="176" width="46" height="18" rx="9" fill="#F1EBDD"/>
+    <circle cx="396" cy="185" r="3" fill="#B69462"/>
+    <path d="M404 185h19" stroke="#A78A62" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect x="456" y="145" width="142" height="68" rx="10" fill="#F4F6F6" stroke="#E6E9E8"/>
+    <text x="470" y="164" fill="#778087" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing=".8">INVOICE ACTIVITY</text>
+    <path d="M470 194h16v-8h16v-12h16v9h16v-15h16v26" stroke="#7793A0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <rect x="184" y="226" width="251" height="156" rx="11" fill="#FCFBF8" stroke="#E6E9E8"/>
+  <text x="200" y="249" fill="#4B5154" font-family="Arial, sans-serif" font-size="11" font-weight="700">Business analytics</text>
+  <text x="200" y="266" fill="#92989A" font-family="Arial, sans-serif" font-size="8">Activity overview</text>
+  <path d="M205 348h215M205 321h215M205 294h215" stroke="#EEF0EF"/>
+  <rect x="220" y="313" width="19" height="35" rx="3" fill="#C8D6DB"/>
+  <rect x="251" y="297" width="19" height="51" rx="3" fill="#AFC2CA"/>
+  <rect x="282" y="322" width="19" height="26" rx="3" fill="#D9CFE0"/>
+  <rect x="313" y="282" width="19" height="66" rx="3" fill="#849EAA"/>
+  <rect x="344" y="302" width="19" height="46" rx="3" fill="#B4C7CE"/>
+  <rect x="375" y="289" width="19" height="59" rx="3" fill="#A395B1"/>
+  <text x="221" y="365" fill="#999598" font-family="Arial, sans-serif" font-size="8">W1</text>
+  <text x="282" y="365" fill="#999598" font-family="Arial, sans-serif" font-size="8">W3</text>
+  <text x="344" y="365" fill="#999598" font-family="Arial, sans-serif" font-size="8">W5</text>
+
+  <rect x="445" y="226" width="153" height="156" rx="11" fill="#F4F6F6" stroke="#E6E9E8"/>
+  <text x="460" y="249" fill="#4B5154" font-family="Arial, sans-serif" font-size="11" font-weight="700">Recent clients</text>
+  <g>
+    <circle cx="474" cy="278" r="10" fill="#D9CFE0"/><path d="M492 274h86M492 282h56" stroke="#A9A5A9" stroke-linecap="round"/>
+    <circle cx="474" cy="312" r="10" fill="#C6D7D1"/><path d="M492 308h86M492 316h48" stroke="#A9A5A9" stroke-linecap="round"/>
+    <circle cx="474" cy="346" r="10" fill="#DCD4C5"/><path d="M492 342h86M492 350h62" stroke="#A9A5A9" stroke-linecap="round"/>
+  </g>
+</svg>
